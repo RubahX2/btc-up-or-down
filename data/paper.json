@@ -1,10 +1,10 @@
 {
  "start_capital": 1000.0,
- "equity": 1035.6344354118683,
+ "equity": 989.6004270825002,
  "position": 1.0,
  "units": 0.022868475133825433,
- "last_mark": 45299.5,
- "last_time_ms": 1796430074032,
+ "last_mark": 43299.5,
+ "last_time_ms": 1796516469905,
  "start_date": "2026-10-31",
  "start_mark": 77230.5,
  "history": [
@@ -475,6 +475,19 @@
    "funding": 0.2961,
    "equity": 1035.63,
    "buy_hold": 586.55
+  },
+  {
+   "target_date": "2026-12-06",
+   "time": "2026-12-06T00:21:10+00:00",
+   "signal": "up",
+   "position": 1.0,
+   "mid": 43299.5,
+   "fill": 43299.5,
+   "fee": 0.0,
+   "slippage": 0.0,
+   "funding": 0.2971,
+   "equity": 989.6,
+   "buy_hold": 560.65
   }
  ]
 }
