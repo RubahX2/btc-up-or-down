@@ -1,10 +1,10 @@
 {
  "start_capital": 1000.0,
- "equity": 1015.7933289484143,
+ "equity": 1015.9595705840877,
  "position": 0.0,
  "units": 0.0,
- "last_mark": 47403.5,
- "last_time_ms": 1796775677361,
+ "last_mark": 50111.5,
+ "last_time_ms": 1796862086571,
  "start_date": "2026-10-31",
  "start_mark": 77230.5,
  "history": [
@@ -607,9 +607,24 @@
    "buy_hold": 613.79,
    "signals_on": 0,
    "hlp_gain": 0.0945
+  },
+  {
+   "target_date": "2026-12-10",
+   "time": "2026-12-10T00:21:26+00:00",
+   "signal": "down",
+   "position": 0.0,
+   "mid": 50111.5,
+   "fill": 50111.5,
+   "fee": 0.0,
+   "slippage": 0.0,
+   "funding": 0.0,
+   "equity": 1015.96,
+   "buy_hold": 648.86,
+   "signals_on": 0,
+   "hlp_gain": 0.1662
   }
  ],
  "kind": "c1b_hlp",
  "hlp_since_ms": 1793426023113,
- "hlp_last_ms": 1796775676940
+ "hlp_last_ms": 1796862086397
 }
