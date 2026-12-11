@@ -1,17 +1,17 @@
 {
- "fetched_at": "2026-12-10T00:21:17+00:00",
+ "fetched_at": "2026-12-11T00:21:07+00:00",
  "problems": [],
- "last_close_date": "2026-12-09",
- "n_days": 4161,
- "funding_days": 1308,
+ "last_close_date": "2026-12-10",
+ "n_days": 4162,
+ "funding_days": 1309,
  "positioning": {
-  "tijd_utc": "2026-12-10T00:21:24+00:00",
-  "mark": 50107.6,
-  "oracle": 50133.1,
-  "oi_btc": 44166.07816,
-  "oi_usd": 2213056178.010016,
-  "funding_uur": 5.1048e-06,
-  "premie": -0.0004208796,
-  "volume_24u_usd": 4940586929.481473
+  "tijd_utc": "2026-12-11T00:21:13+00:00",
+  "mark": 46860.0,
+  "oracle": 46882.6,
+  "oi_btc": 42740.51098,
+  "oi_usd": 2002820344.5228,
+  "funding_uur": 9.3567e-06,
+  "premie": -0.0004607253,
+  "volume_24u_usd": 3262662118.19547
  }
 }
