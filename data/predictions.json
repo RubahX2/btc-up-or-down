@@ -609,6 +609,20 @@
   "signal": "down",
   "ref_date": "2026-12-10",
   "ref_close": 46884.03,
+  "outcome": "up",
+  "close": 46934.52,
+  "hit": false
+ },
+ {
+  "target_date": "2026-12-12",
+  "made_at": "2026-12-12T00:21:10+00:00",
+  "delay_h": 0.35,
+  "late": false,
+  "model_version": "0.2-logreg-cb",
+  "p_up": 0.4919,
+  "signal": "down",
+  "ref_date": "2026-12-11",
+  "ref_close": 46934.52,
   "outcome": null
  }
 ]
