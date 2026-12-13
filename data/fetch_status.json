@@ -1,8 +1,17 @@
 {
- "fetched_at": "2026-12-12T14:54:10+00:00",
+ "fetched_at": "2026-12-13T00:21:10+00:00",
  "problems": [],
- "last_close_date": "2026-12-11",
- "n_days": 4163,
- "funding_days": 1310,
- "positioning": "vandaag al gelogd"
+ "last_close_date": "2026-12-12",
+ "n_days": 4164,
+ "funding_days": 1311,
+ "positioning": {
+  "tijd_utc": "2026-12-13T00:21:17+00:00",
+  "mark": 47761.0,
+  "oracle": 47781.1,
+  "oi_btc": 45787.1957,
+  "oi_usd": 2186842253.8276997,
+  "funding_uur": 1.04046e-05,
+  "premie": -0.0003997396,
+  "volume_24u_usd": 1322077334.7450497
+ }
 }
