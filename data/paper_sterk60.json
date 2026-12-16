@@ -3,8 +3,8 @@
  "equity": 879.9688748052563,
  "position": 0.0,
  "units": 0.0,
- "last_mark": 45643.5,
- "last_time_ms": 1797294070913,
+ "last_mark": 44310.5,
+ "last_time_ms": 1797380485608,
  "start_date": "2026-10-31",
  "start_mark": 77230.5,
  "history": [
@@ -605,6 +605,19 @@
    "funding": 0.0,
    "equity": 879.97,
    "buy_hold": 591.0
+  },
+  {
+   "target_date": "2026-12-16",
+   "time": "2026-12-16T00:21:25+00:00",
+   "signal": "down",
+   "position": 0.0,
+   "mid": 44310.5,
+   "fill": 44310.5,
+   "fee": 0.0,
+   "slippage": 0.0,
+   "funding": 0.0,
+   "equity": 879.97,
+   "buy_hold": 573.74
   }
  ]
 }
