@@ -1,12 +1,12 @@
 {
  "kind": "carry",
  "start_capital": 1000.0,
- "equity": 1003.3863650388964,
+ "equity": 1003.4258629292783,
  "position": 0.0,
  "units": 0.00647040353228323,
  "entry": 77230.5,
- "collateral": 503.67386503889645,
- "last_time_ms": 1797812478621,
+ "collateral": 503.7133629292784,
+ "last_time_ms": 1797898874826,
  "start_date": "2026-10-31",
  "start_mark": 77230.5,
  "history": [
@@ -581,6 +581,17 @@
    "rebalanced": false,
    "equity": 1003.39,
    "buy_hold": 599.23
+  },
+  {
+   "target_date": "2026-12-22",
+   "time": "2026-12-22T00:21:15+00:00",
+   "mid": 44999.5,
+   "fee": 0.0,
+   "slippage": 0.0,
+   "funding": -0.0395,
+   "rebalanced": false,
+   "equity": 1003.43,
+   "buy_hold": 582.66
   }
  ]
 }
