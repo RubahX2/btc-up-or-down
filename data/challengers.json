@@ -4783,7 +4783,9 @@
   },
   "position": -1.0,
   "backfilled": false,
-  "primary": false
+  "primary": false,
+  "btc_ret": 0.014069,
+  "strat_ret": -0.014069
  },
  {
   "target_date": "2026-12-25",
@@ -4796,7 +4798,9 @@
   },
   "position": 0.0,
   "backfilled": false,
-  "primary": false
+  "primary": false,
+  "btc_ret": 0.014069,
+  "strat_ret": 0.0
  },
  {
   "target_date": "2026-12-25",
@@ -4809,7 +4813,9 @@
   },
   "position": 0.0,
   "backfilled": false,
-  "primary": false
+  "primary": false,
+  "btc_ret": 0.014069,
+  "strat_ret": 0.0
  },
  {
   "target_date": "2026-12-25",
@@ -4822,7 +4828,9 @@
   },
   "position": 0.0,
   "backfilled": false,
-  "primary": false
+  "primary": false,
+  "btc_ret": 0.014069,
+  "strat_ret": 0.0
  },
  {
   "target_date": "2026-12-25",
@@ -4835,12 +4843,91 @@
   },
   "position": 0.0,
   "backfilled": false,
-  "primary": true
+  "primary": true,
+  "btc_ret": 0.014069,
+  "strat_ret": 0.0
  },
  {
   "target_date": "2026-12-25",
   "challenger_id": "C2-carry-v1",
   "made_at": "2026-12-25T00:21:21+00:00",
+  "delay_h": 0.36,
+  "late": false,
+  "input": {},
+  "position": 0.0,
+  "backfilled": false,
+  "primary": false,
+  "btc_ret": 0.014069
+ },
+ {
+  "target_date": "2026-12-26",
+  "challenger_id": "A-longshort@0.2-logreg-cb",
+  "made_at": "2026-12-26T00:21:19+00:00",
+  "delay_h": 0.36,
+  "late": false,
+  "input": {
+   "p_up": 0.4806
+  },
+  "position": -1.0,
+  "backfilled": false,
+  "primary": false
+ },
+ {
+  "target_date": "2026-12-26",
+  "challenger_id": "B-sterk60@0.2-logreg-cb",
+  "made_at": "2026-12-26T00:21:19+00:00",
+  "delay_h": 0.36,
+  "late": false,
+  "input": {
+   "p_up": 0.4806
+  },
+  "position": 0.0,
+  "backfilled": false,
+  "primary": false
+ },
+ {
+  "target_date": "2026-12-26",
+  "challenger_id": "C1-trend5of8-v1",
+  "made_at": "2026-12-26T00:21:19+00:00",
+  "delay_h": 0.36,
+  "late": false,
+  "input": {
+   "signals_on": 2
+  },
+  "position": 0.0,
+  "backfilled": false,
+  "primary": false
+ },
+ {
+  "target_date": "2026-12-26",
+  "challenger_id": "C1b-hlp-v1",
+  "made_at": "2026-12-26T00:21:19+00:00",
+  "delay_h": 0.36,
+  "late": false,
+  "input": {
+   "signals_on": 2
+  },
+  "position": 0.0,
+  "backfilled": false,
+  "primary": false
+ },
+ {
+  "target_date": "2026-12-26",
+  "challenger_id": "C1b-trend6of8-v1",
+  "made_at": "2026-12-26T00:21:19+00:00",
+  "delay_h": 0.36,
+  "late": false,
+  "input": {
+   "signals_on": 2
+  },
+  "position": 0.0,
+  "backfilled": false,
+  "primary": true
+ },
+ {
+  "target_date": "2026-12-26",
+  "challenger_id": "C2-carry-v1",
+  "made_at": "2026-12-26T00:21:19+00:00",
   "delay_h": 0.36,
   "late": false,
   "input": {},
